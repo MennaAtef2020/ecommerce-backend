@@ -1,0 +1,8 @@
+node_modules
+.env
+
+# uploaded images (keep the folder itself)
+uploads/*
+!uploads/.gitkeep
+
+*.log
