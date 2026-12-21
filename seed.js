@@ -95,7 +95,7 @@ const productsData = [
     brand: "HomeChef",
     tags: ["مطبخ", "طهي", "منزلي"],
     categorySlug: "home-products",
-    images: ["https://images.unsplash.com/photo-1584990347449-a5ec7c599e88?w=500&h=500&fit=crop"],
+    images: ["https://images.unsplash.com/photo-1590794056226-79ef3a8147e1?w=500&h=500&fit=crop"],
   },
   {
     title: "مصباح مكتب LED",
